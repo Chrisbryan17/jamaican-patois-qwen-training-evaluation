@@ -1,0 +1,43 @@
+{
+  "source": "Author-owned private Kaggle notebook R9, version 4; normalized notebook SHA-256 pin",
+  "source_sha256": "1ff00cce4096f63ac558f2675cd5495bcb113094d52ba2173af8d9880659a9c3",
+  "exact_code_cells": [
+    {
+      "file": "historical_cells/01_setup.py",
+      "code_cell_index_zero_based": 1,
+      "sha256": "f13df23960daa6e9a1998c8affc6e4be44e31ff072d846c1c3f69c5f86d8d19e",
+      "bytes": 822
+    },
+    {
+      "file": "historical_cells/03_tokenize.py",
+      "code_cell_index_zero_based": 3,
+      "sha256": "001f8cdc1dda8992dd7aa53406513ae160103f82802afff153d97c503be4ea18",
+      "bytes": 2068
+    },
+    {
+      "file": "historical_cells/04_lora_config.py",
+      "code_cell_index_zero_based": 4,
+      "sha256": "8eeff91384f8a04881f1830b0b74f0c06d7eb36f252e0ce4d1f1fbc763a84a9f",
+      "bytes": 930
+    },
+    {
+      "file": "historical_cells/05_baseline_nll.py",
+      "code_cell_index_zero_based": 5,
+      "sha256": "f6de07aea768ffcd41f973714a60efea3b0830930f7cc2fe217493733749bbf6",
+      "bytes": 539
+    },
+    {
+      "file": "historical_cells/06_training.py",
+      "code_cell_index_zero_based": 6,
+      "sha256": "b2594d5c26b63071faae925cdf2d4d381ac1b732b989075136fb95ab072f5f71",
+      "bytes": 1176
+    },
+    {
+      "file": "historical_cells/07_heldout_nll.py",
+      "code_cell_index_zero_based": 7,
+      "sha256": "ad1f9d16498ce02a41b9bab9f75ed51949b29ebe7518054de4de7784d718caa6",
+      "bytes": 742
+    }
+  ],
+  "excluded": "Dataset download/sampling cell; installation cell; conversational prompts, outputs and review artifacts; data, model weights, adapters, tokenizer files, credentials and full notebook history."
+}
